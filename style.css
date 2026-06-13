@@ -1,0 +1,176 @@
+body{
+    margin:0;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:#fff5f7;
+
+    font-family:Arial, sans-serif;
+}
+
+.container{
+    text-align:center;
+}
+
+h1{
+    color:#ff4d88;
+}
+
+p{
+    color:#555;
+}
+
+input{
+    width:300px;
+    padding:12px;
+
+    border:2px solid #ffb3c6;
+    border-radius:30px;
+
+    font-size:16px;
+}
+
+button{
+    padding:10px 25px;
+
+    border:none;
+    border-radius:25px;
+
+    background:#ff4d88;
+    color:white;
+
+    cursor:pointer;
+}
+.fade-in{
+    animation:fadeIn 1s ease;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.loader{
+    width:70px;
+    height:70px;
+
+    margin:25px auto;
+
+    border:8px solid #ffd6e7;
+    border-top:8px solid #ff4f8b;
+
+    border-radius:50%;
+
+    animation:spin 1s linear infinite;
+}
+
+@keyframes spin{
+
+    0%{
+        transform:rotate(0deg);
+    }
+
+    100%{
+        transform:rotate(360deg);
+    }
+
+}
+
+.small-text{
+    margin-top:15px;
+    color:#888;
+    font-size:15px;
+}
+.aqheel-photo{
+    width:250px;
+    height:320px;
+    object-fit:cover;
+    border-radius:20px;
+    border:5px solid white;
+    margin-top:15px;
+    box-shadow:0 10px 25px rgba(255,105,180,0.3);
+}
+
+.flowers{
+    font-size:24px;
+    margin:10px 0;
+}
+
+.verified{
+    color:#ff4f8b;
+    font-size:16px;
+    font-weight:bold;
+}
+.card{
+    background:white;
+    padding:15px;
+    margin:15px auto;
+    border-radius:20px;
+    width:80%;
+    box-shadow:0 4px 15px rgba(255,105,180,0.15);
+    font-size:18px;
+}
+
+.special-card{
+    background:#ffe4ec;
+    padding:20px;
+    margin:25px auto;
+    border-radius:20px;
+    width:85%;
+    font-size:22px;
+    font-weight:bold;
+    box-shadow:0 6px 20px rgba(255,105,180,0.25);
+}
+.final-title{
+    font-size:45px;
+    color:#ff4f8b;
+    margin:10px 0;
+}
+
+.final-text{
+    font-size:22px;
+    margin:10px;
+}
+
+.confetti{
+    font-size:30px;
+    margin-top:30px;
+    animation: float 2s infinite alternate;
+}
+
+@keyframes float{
+    from{
+        transform:translateY(0);
+    }
+    to{
+        transform:translateY(-10px);
+    }
+}
+.final-page{
+    background: linear-gradient(
+        135deg,
+        #f3e8ff,
+        #e9d5ff,
+        #ddd6fe,
+        #fff4c2
+    );
+
+    min-height:100vh;
+    text-align:center;
+}
+
+.final-title{
+    color:#ff4f8b;
+    font-size:55px;
+    text-shadow:0 0 15px rgba(255,255,255,0.8);
+}
